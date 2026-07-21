@@ -1,0 +1,8 @@
+name: CommandBlockManager
+version: '${version}'
+
+main: MiniCash.CommandBlockManager
+api-version: '1.21.11'
+load: POSTWORLD
+author: MiniCash
+description: コマンドブロックによるコマンドの使用をログに保存、コマンドブロックの位置を取得するよ！
